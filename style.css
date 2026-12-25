@@ -18,6 +18,18 @@ body {
   cursor: pointer;
 }
 
+/*mobile version veiw*/
+@media (max-width: 600px) {
+  body {
+    padding-top: 80px;
+  }
+
+  #theme-btn {
+    top: 16px;
+    right: 16px;
+  }
+}
+
 /*dark theme*/
 body.dark #themeBtn {
   background: #38bdf8;
